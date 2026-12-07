@@ -439,9 +439,9 @@
   "forecast_1m_median": 1342.0,
   "forecast_1m_lower": 1282.4,
   "forecast_1m_upper": 1404.9,
-  "actual_1m": null,
-  "direction_correct": null,
-  "within_band": null
+  "actual_1m": 1317.3,
+  "direction_correct": true,
+  "within_band": true
  },
  {
   "date": "2026-11-06",
@@ -451,9 +451,9 @@
   "forecast_1m_median": 1343.4,
   "forecast_1m_lower": 1283.6,
   "forecast_1m_upper": 1406.3,
-  "actual_1m": null,
-  "direction_correct": null,
-  "within_band": null
+  "actual_1m": 1317.3,
+  "direction_correct": true,
+  "within_band": true
  },
  {
   "date": "2026-11-09",
@@ -667,6 +667,18 @@
   "forecast_1m_median": 1321.7,
   "forecast_1m_lower": 1262.7,
   "forecast_1m_upper": 1384.0,
+  "actual_1m": null,
+  "direction_correct": null,
+  "within_band": null
+ },
+ {
+  "date": "2026-12-07",
+  "spot": 1317.3,
+  "up_probability": 37.7,
+  "best_model": "LightGBM",
+  "forecast_1m_median": 1317.9,
+  "forecast_1m_lower": 1259.0,
+  "forecast_1m_upper": 1380.1,
   "actual_1m": null,
   "direction_correct": null,
   "within_band": null
