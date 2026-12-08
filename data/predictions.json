@@ -682,5 +682,17 @@
   "actual_1m": null,
   "direction_correct": null,
   "within_band": null
+ },
+ {
+  "date": "2026-12-08",
+  "spot": 1315.2,
+  "up_probability": 37.6,
+  "best_model": "LightGBM",
+  "forecast_1m_median": 1315.8,
+  "forecast_1m_lower": 1256.8,
+  "forecast_1m_upper": 1378.0,
+  "actual_1m": null,
+  "direction_correct": null,
+  "within_band": null
  }
 ]
