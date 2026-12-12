@@ -690,25 +690,25 @@
   ],
   "lower": [
    2.5464,
-   2.5229,
+   2.523,
    2.507,
    2.4933,
    2.4814,
    2.4707,
    2.4609,
    2.4517,
-   2.4431,
-   2.435,
-   2.4273,
+   2.4432,
+   2.4351,
+   2.4274,
    2.42
   ],
   "upper": [
    2.6338,
    2.6579,
    2.6736,
-   2.6874,
+   2.6873,
    2.6992,
-   2.71,
+   2.7099,
    2.7198,
    2.7289,
    2.7375,
@@ -964,26 +964,26 @@
    0.19
   ],
   "forecast": [
-   0.32,
-   0.37,
-   0.41,
-   0.44,
-   0.48,
-   0.51,
-   0.54,
    0.57,
-   0.59,
-   0.62,
-   0.64,
-   0.67,
-   0.69,
-   0.71,
-   0.73,
-   0.76,
-   0.78,
-   0.8,
-   0.82,
-   0.83
+   0.66,
+   0.74,
+   0.81,
+   0.87,
+   0.93,
+   0.98,
+   1.03,
+   1.07,
+   1.11,
+   1.15,
+   1.19,
+   1.23,
+   1.26,
+   1.29,
+   1.32,
+   1.35,
+   1.38,
+   1.4,
+   1.43
   ],
   "method": "GARCH(1,1)-t"
  },
@@ -4875,7 +4875,7 @@
     0.119,
     0.761,
     0.03,
-    0.112,
+    0.108,
     0.135
    ],
    [
@@ -4884,7 +4884,7 @@
     0.187,
     0.185,
     -0.038,
-    0.036,
+    0.043,
     0.084
    ],
    [
@@ -4893,7 +4893,7 @@
     1.0,
     0.056,
     -0.076,
-    -0.034,
+    -0.012,
     0.029
    ],
    [
@@ -4902,7 +4902,7 @@
     0.056,
     1.0,
     0.029,
-    0.113,
+    0.115,
     0.088
    ],
    [
@@ -4915,10 +4915,10 @@
     0.406
    ],
    [
-    0.112,
-    0.036,
-    -0.034,
-    0.113,
+    0.108,
+    0.043,
+    -0.012,
+    0.115,
     0.327,
     1.0,
     0.363
@@ -5021,7 +5021,8 @@
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=GE",
-   "source_updated": "2026-11-11"
+   "source_updated": "2026-11-11",
+   "refresh_failed": true
   },
   "tourism": {
    "available": true,
@@ -5132,7 +5133,8 @@
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/NE.RSB.GNFS.CD?locations=GE",
-   "source_updated": "2026-11-11"
+   "source_updated": "2026-11-11",
+   "refresh_failed": true
   },
   "reserves": {
    "available": true,
@@ -5206,7 +5208,8 @@
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GE",
-   "source_updated": "2026-11-11"
+   "source_updated": "2026-11-11",
+   "refresh_failed": true
   },
   "gdp": {
    "available": true,
@@ -5789,7 +5792,6 @@
    "unit": "지수",
    "frequency": "일별",
    "labels": [
-    "2025-12-22",
     "2025-12-23",
     "2025-12-24",
     "2025-12-26",
@@ -6038,10 +6040,10 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ],
    "values": [
-    14.08,
     14.0,
     13.47,
     13.6,
@@ -6290,7 +6292,8 @@
     21.67,
     23.26,
     21.83,
-    20.73
+    20.73,
+    26.23
    ],
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/VIXCLS"
@@ -6822,20 +6825,20 @@
   "available": true,
   "items": [
    {
+    "title": "South Armenia: Tourism and Nature as Partners",
+    "link": "https://georgiatoday.ge/south-armenia-tourism-and-nature-as-partners/",
+    "source": "Georgia Today",
+    "published": "2026-12-11",
+    "category": "관련 경제",
+    "timestamp": 1796947200.0
+   },
+   {
     "title": "UK Regains Top Investor Spot as Georgia’s FDI Falls 23.7% in Q3",
     "link": "https://civil.ge/archives/763560",
     "source": "Civil Georgia",
     "published": "2026-12-09",
     "category": "관련 경제",
     "timestamp": 1796815971.0
-   },
-   {
-    "title": "FDI in Georgia falls 23% to $1.2 billion in nine months of 2026",
-    "link": "https://georgiatoday.ge/fdi-in-georgia-falls-23-to-1-2-billion-in-nine-months-of-2026/",
-    "source": "Georgia Today",
-    "published": "2026-12-09",
-    "category": "관련 경제",
-    "timestamp": 1796774400.0
    }
   ],
   "sources": [
@@ -6848,7 +6851,7 @@
     "status": "수집 성공"
    }
   ],
-  "collected_at": "2026-12-11 06:58 UTC",
+  "collected_at": "2026-12-12 06:57 UTC",
   "window_days": 30
  },
  "direction": {
@@ -6904,12 +6907,12 @@
   },
   "reliability": [
    {
-    "예측확률 평균": 23.32075928406942,
+    "예측확률 평균": 23.320759284069183,
     "실제 상승 비율": 16.666666666666664,
     "표본": 6
    },
    {
-    "예측확률 평균": 31.98257050724837,
+    "예측확률 평균": 31.982570507248315,
     "실제 상승 비율": 0.0,
     "표본": 5
    }
@@ -6930,12 +6933,12 @@
  "meta": {
   "mode": "live",
   "source": "National Bank of Georgia",
-  "generated_at_display": "2026-12-11 10:58 트빌리시",
-  "elapsed_sec": 60.8,
+  "generated_at_display": "2026-12-12 10:57 트빌리시",
+  "elapsed_sec": 56.8,
   "failed_dates": []
  },
  "tracking": {
-  "total": 63,
+  "total": 64,
   "scored": 43,
   "direction_hit_rate": 100.0,
   "band_coverage": 100.0,
@@ -7729,6 +7732,18 @@
    },
    {
     "date": "2026-12-11",
+    "as_of": "2026-12-11",
+    "spot": 2.588,
+    "lower": 2.5314,
+    "median": 2.5859,
+    "upper": 2.6396,
+    "probability": 16.9,
+    "actual": null,
+    "correct": null,
+    "within_band": null
+   },
+   {
+    "date": "2026-12-12",
     "as_of": "2026-12-11",
     "spot": 2.588,
     "lower": 2.5314,

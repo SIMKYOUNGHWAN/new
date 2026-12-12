@@ -797,5 +797,17 @@
   "actual": null,
   "correct": null,
   "within_band": null
+ },
+ {
+  "date": "2026-12-12",
+  "as_of": "2026-12-11",
+  "spot": 2.588,
+  "lower": 2.5314,
+  "median": 2.5859,
+  "upper": 2.6396,
+  "probability": 16.9,
+  "actual": null,
+  "correct": null,
+  "within_band": null
  }
 ]
