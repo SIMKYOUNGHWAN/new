@@ -745,12 +745,12 @@
  },
  {
   "date": "2026-12-16",
-  "spot": 1321.5,
-  "up_probability": 37.8,
+  "spot": 1335.7,
+  "up_probability": 37.3,
   "best_model": "LightGBM",
-  "forecast_1m_median": 1322.3,
-  "forecast_1m_lower": 1263.2,
-  "forecast_1m_upper": 1384.5,
+  "forecast_1m_median": 1336.9,
+  "forecast_1m_lower": 1277.4,
+  "forecast_1m_upper": 1399.6,
   "actual_1m": null,
   "direction_correct": null,
   "within_band": null
