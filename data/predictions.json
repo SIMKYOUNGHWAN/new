@@ -523,9 +523,9 @@
   "forecast_1m_median": 1336.2,
   "forecast_1m_lower": 1276.8,
   "forecast_1m_upper": 1398.8,
-  "actual_1m": null,
-  "direction_correct": null,
-  "within_band": null
+  "actual_1m": 1350.8,
+  "direction_correct": false,
+  "within_band": true
  },
  {
   "date": "2026-11-18",
@@ -751,6 +751,18 @@
   "forecast_1m_median": 1336.9,
   "forecast_1m_lower": 1277.4,
   "forecast_1m_upper": 1399.6,
+  "actual_1m": null,
+  "direction_correct": null,
+  "within_band": null
+ },
+ {
+  "date": "2026-12-17",
+  "spot": 1350.8,
+  "up_probability": 38.2,
+  "best_model": "LightGBM",
+  "forecast_1m_median": 1352.4,
+  "forecast_1m_lower": 1292.2,
+  "forecast_1m_upper": 1415.8,
   "actual_1m": null,
   "direction_correct": null,
   "within_band": null
