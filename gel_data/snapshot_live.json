@@ -690,25 +690,25 @@
   ],
   "lower": [
    2.5464,
-   2.5229,
+   2.523,
    2.507,
    2.4933,
    2.4814,
    2.4707,
    2.4609,
    2.4517,
-   2.4431,
-   2.435,
-   2.4273,
+   2.4432,
+   2.4351,
+   2.4274,
    2.42
   ],
   "upper": [
    2.6338,
    2.6579,
    2.6736,
-   2.6874,
+   2.6873,
    2.6992,
-   2.71,
+   2.7099,
    2.7198,
    2.7289,
    2.7375,
@@ -4884,7 +4884,7 @@
     0.195,
     0.178,
     -0.028,
-    0.041,
+    0.042,
     0.088
    ],
    [
@@ -4893,7 +4893,7 @@
     1.0,
     0.058,
     -0.056,
-    -0.013,
+    -0.014,
     0.03
    ],
    [
@@ -4902,7 +4902,7 @@
     0.058,
     1.0,
     0.039,
-    0.127,
+    0.125,
     0.095
    ],
    [
@@ -4916,9 +4916,9 @@
    ],
    [
     0.107,
-    0.041,
-    -0.013,
-    0.127,
+    0.042,
+    -0.014,
+    0.125,
     0.34,
     1.0,
     0.362
@@ -5021,8 +5021,7 @@
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=GE",
-   "source_updated": "2026-11-11",
-   "refresh_failed": true
+   "source_updated": "2026-12-16"
   },
   "tourism": {
    "available": true,
@@ -5059,8 +5058,7 @@
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.CD?locations=GE",
-   "source_updated": "2026-11-11",
-   "refresh_failed": true
+   "source_updated": "2026-12-16"
   },
   "fdi": {
    "available": true,
@@ -5089,16 +5087,15 @@
     1304.025,
     1397.879,
     557.174,
-    1290.232,
-    2257.737,
-    2111.981,
-    1602.929,
-    1655.303
+    1318.981,
+    2291.877,
+    2262.479,
+    1631.976,
+    1874.421
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.CD.WD?locations=GE",
-   "source_updated": "2026-11-11",
-   "refresh_failed": true
+   "source_updated": "2026-12-16"
   },
   "trade_bal": {
    "available": true,
@@ -5131,12 +5128,11 @@
     -2432.917,
     -2652.144,
     -2675.78,
-    -2218.706
+    -2120.122
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/NE.RSB.GNFS.CD?locations=GE",
-   "source_updated": "2026-11-11",
-   "refresh_failed": true
+   "source_updated": "2026-12-16"
   },
   "reserves": {
    "available": true,
@@ -5173,8 +5169,7 @@
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=GE",
-   "source_updated": "2026-11-11",
-   "refresh_failed": true
+   "source_updated": "2026-12-16"
   },
   "inflation": {
    "available": true,
@@ -5211,8 +5206,7 @@
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GE",
-   "source_updated": "2026-11-11",
-   "refresh_failed": true
+   "source_updated": "2026-12-16"
   },
   "gdp": {
    "available": true,
@@ -5245,12 +5239,11 @@
     10.959,
     7.832,
     9.68,
-    7.462
+    8.439
    ],
    "source": "World Bank WDI",
    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GE",
-   "source_updated": "2026-11-11",
-   "refresh_failed": true
+   "source_updated": "2026-12-16"
   },
   "nbg_rate": {
    "available": true,
@@ -5798,7 +5791,6 @@
    "unit": "지수",
    "frequency": "일별",
    "labels": [
-    "2025-12-29",
     "2025-12-30",
     "2025-12-31",
     "2026-01-02",
@@ -6047,10 +6039,10 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "values": [
-    14.2,
     14.33,
     14.95,
     14.51,
@@ -6299,7 +6291,8 @@
     26.23,
     23.25,
     24.61,
-    25.4
+    25.4,
+    23.77
    ],
    "source": "FRED",
    "url": "https://fred.stlouisfed.org/series/VIXCLS"
@@ -6845,6 +6838,14 @@
     "published": "2026-12-16",
     "category": "환율·통화정책",
     "timestamp": 1797379200.0
+   },
+   {
+    "title": "Arguments for Monetary Policy Tightening Have Weakened, but Rate Hike Remains on the Table",
+    "link": "https://georgiatoday.ge/arguments-for-monetary-policy-tightening-have-weakened-but-rate-hike-remains-on-the-table/",
+    "source": "Georgia Today",
+    "published": "2026-12-14",
+    "category": "환율·통화정책",
+    "timestamp": 1797206400.0
    }
   ],
   "sources": [
@@ -6857,7 +6858,7 @@
     "status": "수집 성공"
    }
   ],
-  "collected_at": "2026-12-16 22:05 UTC",
+  "collected_at": "2026-12-17 18:50 UTC",
   "window_days": 30
  },
  "direction": {
@@ -6913,12 +6914,12 @@
   },
   "reliability": [
    {
-    "예측확률 평균": 21.48209711853135,
+    "예측확률 평균": 21.48209711853133,
     "실제 상승 비율": 20.0,
     "표본": 5
    },
    {
-    "예측확률 평균": 30.08540902792683,
+    "예측확률 평균": 30.08540902792684,
     "실제 상승 비율": 0.0,
     "표본": 6
    }
@@ -6939,8 +6940,8 @@
  "meta": {
   "mode": "live",
   "source": "National Bank of Georgia",
-  "generated_at_display": "2026-12-17 02:05 트빌리시",
-  "elapsed_sec": 156.6,
+  "generated_at_display": "2026-12-17 22:50 트빌리시",
+  "elapsed_sec": 19.2,
   "failed_dates": []
  },
  "tracking": {
