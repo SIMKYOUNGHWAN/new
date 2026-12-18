@@ -618,9 +618,10 @@
   "median": 2.59,
   "upper": 2.644,
   "probability": 20.3,
-  "actual": null,
-  "correct": null,
-  "within_band": null
+  "actual": 2.5857,
+  "correct": true,
+  "within_band": true,
+  "actual_date": "2026-12-18"
  },
  {
   "date": "2026-11-20",
@@ -846,6 +847,18 @@
   "median": 2.5837,
   "upper": 2.6372,
   "probability": 16.0,
+  "actual": null,
+  "correct": null,
+  "within_band": null
+ },
+ {
+  "date": "2026-12-18",
+  "as_of": "2026-12-18",
+  "spot": 2.5857,
+  "lower": 2.5289,
+  "median": 2.5833,
+  "upper": 2.6368,
+  "probability": 16.3,
   "actual": null,
   "correct": null,
   "within_band": null
