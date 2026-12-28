@@ -956,7 +956,6 @@
  },
  "sentiment": {
   "labels": [
-   "2026-11-11",
    "2026-11-12",
    "2026-11-13",
    "2026-11-16",
@@ -985,10 +984,10 @@
    "2026-12-17",
    "2026-12-18",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ],
   "values": [
-   -0.28,
    -0.82,
    -1.08,
    -2.62,
@@ -1017,7 +1016,8 @@
    -0.55,
    0.21,
    0.31,
-   0.23
+   0.23,
+   0.65
   ]
  },
  "cds": {
@@ -2733,20 +2733,12 @@
   }
  },
  "tracking": {
-  "total": 69,
+  "total": 70,
   "scored": 49,
-  "pending": 20,
+  "pending": 21,
   "direction_hit_rate": 69.4,
   "band_coverage": 100.0,
   "recent": [
-   {
-    "date": "2026-12-08",
-    "spot": 1315.2,
-    "up_probability": 37.6,
-    "forecast": 1315.8,
-    "actual": null,
-    "correct": null
-   },
    {
     "date": "2026-12-09",
     "spot": 1316.8,
@@ -2834,6 +2826,14 @@
     "forecast": 1339.4,
     "actual": null,
     "correct": null
+   },
+   {
+    "date": "2026-12-25",
+    "spot": 1338.2,
+    "up_probability": 35.2,
+    "forecast": 1339.4,
+    "actual": null,
+    "correct": null
    }
   ],
   "note": "예측 시점부터 30일이 지난 건만 채점합니다. 90% 밴드라면 적중 구간 비율이 90% 근처여야 정상입니다."
@@ -2842,71 +2842,53 @@
   "available": true,
   "items": [
    {
-    "title": "'살 것도 먹을 것도 많네'…외국인들 한국서 20조 긁었다",
+    "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
     "source": "한국경제",
-    "link": "https://www.hankyung.com/article/202612240030i",
-    "published": "2026-12-24 10:09"
+    "link": "https://www.hankyung.com/article/2026122518987",
+    "published": "2026-12-25 09:38"
    },
    {
-    "title": "내년 개인투자용 국채 3조원 이상 발행…1월 2천800억원",
+    "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
     "source": "연합뉴스 경제",
-    "link": "https://www.yna.co.kr/view/AKR20261224035600002",
-    "published": "2026-12-24 10:00"
+    "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+    "published": "2026-12-25 08:59"
    },
    {
-    "title": "[밤 사이 해외 뉴스] “전쟁 끝나면 원유 쏟아진다”…월가가 찍은 내년 유가 '75달러'",
+    "title": "개인투자용 국채 발행… 내달 2800억 역대최대",
+    "source": "매일경제 경제",
+    "link": "https://www.mk.co.kr/news/economy/12242490",
+    "published": "2026-12-24 17:35"
+   },
+   {
+    "title": "엔비디아 신형 루빈 임대료 시간당 6.8달러…AI 반도체 가격의 비밀 [김주완의 글로벌머니 X파일]",
     "source": "한국경제",
-    "link": "https://www.hankyung.com/article/202612249490i",
-    "published": "2026-12-24 08:06"
+    "link": "https://www.hankyung.com/article/202612240535i",
+    "published": "2026-12-24 17:00"
    },
    {
-    "title": "외국인 덕에 '돈벼락' 맞더니…'땅은 안 사요' 놀라운 반전",
-    "source": "한국경제",
-    "link": "https://www.hankyung.com/article/2026122386911",
-    "published": "2026-12-24 06:00"
-   },
-   {
-    "title": "\"잠깐 시간 좀 주세요\"…한국 온 외국인 VIP들 '뜻밖의 요청' [권용훈의 트렌드워치]",
-    "source": "한국경제",
-    "link": "https://www.hankyung.com/article/202612239180i",
-    "published": "2026-12-24 06:00"
-   },
-   {
-    "title": "금리 세 번 올려도 추락한 엔화…내년 전망 \"145엔VS170엔\" 극과극",
-    "source": "한국경제",
-    "link": "https://www.hankyung.com/article/202612239162i",
-    "published": "2026-12-23 22:14"
-   },
-   {
-    "title": "전직 금통위원·한은 동우회 \"한은, 금융 중심지에 있어야\"(종합)",
+    "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
     "source": "연합뉴스 경제",
-    "link": "https://www.yna.co.kr/view/AKR20261223117851002",
-    "published": "2026-12-23 17:56"
+    "link": "https://www.yna.co.kr/view/AKR20261224128000002",
+    "published": "2026-12-24 15:51"
+   },
+   {
+    "title": "[외환] 원/달러 환율 3.5원 내린 1,335.4원(15:30 기준가)",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20261224121500002",
+    "published": "2026-12-24 15:46"
    },
    {
     "title": "[표] 외국환율고시표",
     "source": "매일경제 경제",
     "link": "https://www.mk.co.kr/news/economy/12241484",
     "published": "2026-12-23 17:33"
-   },
-   {
-    "title": "전직 금통위원들 “한은 세종 이전 반대…중앙은행 독립성 훼손 우려”",
-    "source": "매일경제 경제",
-    "link": "https://www.mk.co.kr/news/economy/12241238",
-    "published": "2026-12-23 15:00"
-   },
-   {
-    "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
-    "source": "매일경제 경제",
-    "link": "https://www.mk.co.kr/news/economy/12240877",
-    "published": "2026-12-23 06:52"
    }
   ],
-  "collected_at": "2026-12-24 13:00",
+  "collected_at": "2026-12-25 12:47",
   "sources_ok": [
-   "연합뉴스 경제(2)",
-   "한국경제(5)",
-   "매일경제 경제(3)"
+   "연합뉴스 경제(3)",
+   "한국경제(2)",
+   "매일경제 경제(2)"
   ],
   "sources_failed": [
    "이데일리 경제"
@@ -2915,10 +2897,10 @@
   "note": "환율 관련 키워드가 제목에 포함된 기사만 모았습니다. 기사와 환율 움직임 사이에 인과관계가 있다는 뜻은 아닙니다."
  },
  "meta": {
-  "generated_at": "2026-12-24T13:00:05.060249+09:00",
-  "generated_at_display": "2026-12-24 13:00 KST",
+  "generated_at": "2026-12-25T12:46:51.569366+09:00",
+  "generated_at_display": "2026-12-25 12:46 KST",
   "mode": "live",
-  "elapsed_sec": 19.08,
+  "elapsed_sec": 8.45,
   "forecast_months": 12,
   "mc_simulations": 5000
  }
