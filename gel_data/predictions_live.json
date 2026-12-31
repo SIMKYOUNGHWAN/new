@@ -761,9 +761,10 @@
   "median": 2.5876,
   "upper": 2.6415,
   "probability": 17.9,
-  "actual": null,
-  "correct": null,
-  "within_band": null
+  "actual": 2.5837,
+  "correct": true,
+  "within_band": true,
+  "actual_date": "2027-01-01"
  },
  {
   "date": "2026-12-08",
@@ -953,6 +954,18 @@
   "median": 2.5814,
   "upper": 2.6349,
   "probability": 16.3,
+  "actual": null,
+  "correct": null,
+  "within_band": null
+ },
+ {
+  "date": "2027-01-01",
+  "as_of": "2027-01-01",
+  "spot": 2.5837,
+  "lower": 2.5267,
+  "median": 2.581,
+  "upper": 2.6344,
+  "probability": 16.2,
   "actual": null,
   "correct": null,
   "within_band": null
