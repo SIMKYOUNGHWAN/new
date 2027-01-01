@@ -956,7 +956,6 @@
  },
  "sentiment": {
   "labels": [
-   "2026-11-17",
    "2026-11-18",
    "2026-11-19",
    "2026-11-20",
@@ -985,10 +984,10 @@
    "2026-12-23",
    "2026-12-24",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "values": [
-   -3.0,
    -2.99,
    -3.0,
    -3.0,
@@ -1017,7 +1016,8 @@
    0.65,
    0.86,
    0.71,
-   0.67
+   0.67,
+   0.35
   ]
  },
  "cds": {
@@ -1134,7 +1134,7 @@
    1333.0
   ],
   "lower": [
-   1281.3,
+   1281.4,
    1263.5,
    1244.2,
    1233.8,
@@ -1144,7 +1144,7 @@
    1191.7,
    1181.0,
    1174.8,
-   1165.2,
+   1165.3,
    1159.5
   ],
   "upper": [
@@ -2733,20 +2733,12 @@
   }
  },
  "tracking": {
-  "total": 74,
+  "total": 75,
   "scored": 54,
-  "pending": 20,
+  "pending": 21,
   "direction_hit_rate": 70.4,
   "band_coverage": 100.0,
   "recent": [
-   {
-    "date": "2026-12-16",
-    "spot": 1335.7,
-    "up_probability": 37.3,
-    "forecast": 1336.9,
-    "actual": null,
-    "correct": null
-   },
    {
     "date": "2026-12-17",
     "spot": 1350.8,
@@ -2834,6 +2826,14 @@
     "forecast": 1334.8,
     "actual": null,
     "correct": null
+   },
+   {
+    "date": "2027-01-01",
+    "spot": 1334.8,
+    "up_probability": 35.0,
+    "forecast": 1334.8,
+    "actual": null,
+    "correct": null
    }
   ],
   "note": "예측 시점부터 30일이 지난 건만 채점합니다. 90% 밴드라면 적중 구간 비율이 90% 근처여야 정상입니다."
@@ -2842,94 +2842,95 @@
   "available": true,
   "items": [
    {
-    "title": "내년 비트코인 '파격 전망' 나왔다…2만5000달러부터 15만달러까지",
-    "source": "이데일리 경제",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=02709286645684096",
-    "published": "2026-12-31 12:38"
-   },
-   {
-    "title": "네이버·두나무 결합 불허에 달라진 원화코인 셈법…\"업비트와 협력 주목\"",
-    "source": "이데일리 경제",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=02699446645684096",
-    "published": "2026-12-31 12:17"
-   },
-   {
-    "title": "비트코인 5%대 급등 5만달러 회복…양자 위협 대응 절충안 나와",
+    "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
     "source": "연합뉴스 경제",
-    "link": "https://www.yna.co.kr/view/AKR20261231076000002",
-    "published": "2026-12-31 11:32"
+    "link": "https://www.yna.co.kr/view/AKR20270101023953003",
+    "published": "2027-01-01 11:54"
    },
    {
-    "title": "회장님 앞에서 불닭 먹고 승진 요청…외국인들 열광한 이유",
-    "source": "한국경제",
-    "link": "https://www.hankyung.com/article/202612313272g",
-    "published": "2026-12-31 11:26"
-   },
-   {
-    "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]",
-    "source": "한국경제",
-    "link": "https://www.hankyung.com/article/2026123125276",
-    "published": "2026-12-31 11:21"
-   },
-   {
-    "title": "‘韓은 100억달러 송금…日은 美 투자할 돈 美은행서 빌렸다",
-    "source": "이데일리 경제",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=02551846645684096",
-    "published": "2026-12-31 11:12"
-   },
-   {
-    "title": "전남광주 농수산식품 수출 2년 연속 10억달러 돌파",
+    "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
     "source": "연합뉴스 경제",
-    "link": "https://www.yna.co.kr/view/AKR20261231043800054",
-    "published": "2026-12-31 10:16"
+    "link": "https://www.yna.co.kr/view/AKR20270101032500003",
+    "published": "2027-01-01 11:14"
    },
    {
-    "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
+    "title": "작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101023952003",
+    "published": "2027-01-01 10:41"
+   },
+   {
+    "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101028100009",
+    "published": "2027-01-01 09:48"
+   },
+   {
+    "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101023951003",
+    "published": "2027-01-01 09:30"
+   },
+   {
+    "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101025600003",
+    "published": "2027-01-01 09:05"
+   },
+   {
+    "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101024900003",
+    "published": "2027-01-01 09:04"
+   },
+   {
+    "title": "[속보] 작년 반도체 수출 5천342억달러로 208％↑…역대 최대",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101025400003",
+    "published": "2027-01-01 09:04"
+   },
+   {
+    "title": "[속보] 작년 수출 1조1931억달러로 68％ 증가…사상 최대",
     "source": "매일경제 경제",
-    "link": "https://www.mk.co.kr/news/economy/12245930",
-    "published": "2026-12-31 04:30"
+    "link": "https://www.mk.co.kr/news/economy/12247628",
+    "published": "2027-01-01 09:03"
    },
    {
-    "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
-    "source": "한국경제",
-    "link": "https://www.hankyung.com/article/202612312332i",
-    "published": "2026-12-31 00:37"
+    "title": "[속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101024000003",
+    "published": "2027-01-01 09:01"
    },
    {
-    "title": "[표] 외국환율고시표",
-    "source": "매일경제 경제",
-    "link": "https://www.mk.co.kr/news/economy/12246335",
-    "published": "2026-12-30 17:48"
+    "title": "[1보] 작년 수출 1조1천931억달러로 68％ 증가…사상 최대",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101023900003",
+    "published": "2027-01-01 09:00"
    },
    {
-    "title": "수출 1조달러 ‘훈풍’에도 중견기업 체감경기 ‘싸늘’",
-    "source": "매일경제 경제",
-    "link": "https://www.mk.co.kr/news/economy/12245994",
-    "published": "2026-12-30 14:33"
-   },
-   {
-    "title": "현대모비스 ‘중국 내 자금’ 활용할 길 생긴다…외환이체 시범사업 승인",
-    "source": "매일경제 경제",
-    "link": "https://www.mk.co.kr/news/economy/12245820",
-    "published": "2026-12-30 10:02"
+    "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
+    "source": "연합뉴스 경제",
+    "link": "https://www.yna.co.kr/view/AKR20270101015400009",
+    "published": "2027-01-01 07:18"
    }
   ],
-  "collected_at": "2026-12-31 13:13",
+  "collected_at": "2027-01-01 13:32",
   "sources_ok": [
-   "연합뉴스 경제(2)",
-   "한국경제(3)",
-   "매일경제 경제(4)",
-   "이데일리 경제(3)"
+   "연합뉴스 경제(18)",
+   "매일경제 경제(3)",
+   "이데일리 경제(1)"
   ],
-  "sources_failed": [],
+  "sources_failed": [
+   "한국경제"
+  ],
   "reason": "",
   "note": "환율 관련 키워드가 제목에 포함된 기사만 모았습니다. 기사와 환율 움직임 사이에 인과관계가 있다는 뜻은 아닙니다."
  },
  "meta": {
-  "generated_at": "2026-12-31T13:13:45.212653+09:00",
-  "generated_at_display": "2026-12-31 13:13 KST",
+  "generated_at": "2027-01-01T13:32:19.366098+09:00",
+  "generated_at_display": "2027-01-01 13:32 KST",
   "mode": "live",
-  "elapsed_sec": 7.56,
+  "elapsed_sec": 7.43,
   "forecast_months": 12,
   "mc_simulations": 5000
  }
