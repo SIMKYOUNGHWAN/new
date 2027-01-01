@@ -6842,7 +6842,7 @@
     "status": "수집 성공"
    }
   ],
-  "collected_at": "2026-12-31 20:47 UTC",
+  "collected_at": "2027-01-01 21:10 UTC",
   "window_days": 30
  },
  "direction": {
@@ -6898,12 +6898,12 @@
   },
   "reliability": [
    {
-    "예측확률 평균": 22.254987381254992,
+    "예측확률 평균": 22.2549873812548,
     "실제 상승 비율": 20.0,
     "표본": 5
    },
    {
-    "예측확률 평균": 30.97811860992012,
+    "예측확률 평균": 30.97811860992011,
     "실제 상승 비율": 0.0,
     "표본": 6
    }
@@ -6924,12 +6924,12 @@
  "meta": {
   "mode": "live",
   "source": "National Bank of Georgia",
-  "generated_at_display": "2027-01-01 00:47 트빌리시",
-  "elapsed_sec": 6.6,
+  "generated_at_display": "2027-01-02 01:10 트빌리시",
+  "elapsed_sec": 22.8,
   "failed_dates": []
  },
  "tracking": {
-  "total": 76,
+  "total": 77,
   "scored": 59,
   "direction_hit_rate": 100.0,
   "band_coverage": 100.0,
@@ -7895,6 +7895,18 @@
    },
    {
     "date": "2027-01-01",
+    "as_of": "2027-01-01",
+    "spot": 2.5837,
+    "lower": 2.5267,
+    "median": 2.581,
+    "upper": 2.6344,
+    "probability": 16.2,
+    "actual": null,
+    "correct": null,
+    "within_band": null
+   },
+   {
+    "date": "2027-01-02",
     "as_of": "2027-01-01",
     "spot": 2.5837,
     "lower": 2.5267,
